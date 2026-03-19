@@ -1,0 +1,33 @@
+feature: Product Content Generator
+
+input:
+  name:
+    type: string
+    required: true
+  brand:
+    type: string
+    required: true
+  category:
+    type: string
+    required: true
+  language:
+    type: string
+    required: true
+  image:
+    type: string
+    required: false
+
+output:
+  title: string
+  description: string
+  seo_tags: array
+
+rules:
+  - Generate an SEO-optimized title with a maximum of 60 characters, ensuring it is engaging and relevant to the product.
+  - Write a product description between 150-200 words, highlighting key features, benefits, and unique selling points.
+  - Ensure the description is persuasive, easy to read, and tailored to the target audience.
+  - Include at least 5-10 relevant SEO keywords naturally within the content.
+  - Ensure the output adheres to the selected language's grammar and cultural nuances.
+  - Avoid keyword stuffing and maintain a natural flow in the content.
+  - If an image is provided, suggest alt text for the image that is descriptive and SEO-friendly.
+  - Ensure the content is free of spelling and grammatical errors.

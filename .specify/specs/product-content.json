@@ -1,0 +1,8 @@
+{
+  "input": {
+    "name": { "type": "string", "required": true },
+    "brand": { "type": "string", "required": true },
+    "category": { "type": "string", "required": true },
+    "language": { "type": "string", "required": true }
+  }
+}
